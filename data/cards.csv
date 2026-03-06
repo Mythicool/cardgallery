@@ -1,0 +1,18 @@
+﻿id,name,franchise,set,card_number,rarity,condition,price,status,location,image_url,note
+pk-001,Charizard,pokemon,Base Set,4,Ultra Rare,Near Mint,$425,available,Dallas,"https://images.pokemontcg.io/base1/4_hires.png","Classic holo fire icon."
+pk-002,Pikachu,pokemon,Scarlet & Violet,173,Illustration Rare,NM,$48,available,Dallas,"https://images.pokemontcg.io/sv01/173_hires.png","Bright color pop in person."
+pk-003,Mewtwo VSTAR,pokemon,Pokemon GO,31,Secret Rare,NM,$55,reserved,Plano,"https://images.pokemontcg.io/pgo/31_hires.png","Reserved through weekend meetup."
+pk-004,Gengar,pokemon,Fusion Strike,157,Ultra Rare,LP,$18,available,Frisco,"https://images.pokemontcg.io/swsh8/157_hires.png","Vibrant purple and deep blacks."
+pk-005,Lugia V,pokemon,Silver Tempest,138,Ultra Rare,NM,$165,sold,Dallas,"https://images.pokemontcg.io/swsh12/138_hires.png","Sold at February collector event."
+pk-006,Giratina V,pokemon,Lost Origin,186,Alt Art,NM,$310,available,Dallas,"https://images.pokemontcg.io/swsh11/186_hires.png","Centering is very strong."
+pk-007,Rayquaza VMAX,pokemon,Evolving Skies,218,Rainbow Rare,NM,$48,available,Plano,"https://images.pokemontcg.io/swsh7/218_hires.png","Excellent rainbow texture under sunlight."
+pk-008,Umbreon VMAX,pokemon,Evolving Skies,215,Alt Art,NM,$820,reserved,Dallas,"https://images.pokemontcg.io/swsh7/215_hires.png","Moon scene chase card."
+op-001,Monkey.D.Luffy,one-piece,Romance Dawn,OP01-003,Leader,NM,$95,available,Dallas,"https://en.onepiece-cardgame.com/images/cardlist/card/OP01-003.png","Flagship leader card for display."
+op-002,Roronoa Zoro,one-piece,Romance Dawn,OP01-025,Super Rare,NM,$74,available,Plano,"https://en.onepiece-cardgame.com/images/cardlist/card/OP01-025.png","Strong foil lines."
+op-003,Trafalgar Law,one-piece,Romance Dawn,OP01-047,Super Rare,NM,$88,reserved,Frisco,"https://en.onepiece-cardgame.com/images/cardlist/card/OP01-047.png","Reserved for local repeat buyer."
+op-004,Nami,one-piece,Pillars of Strength,OP03-040,Special Rare,NM,$205,available,Dallas,"https://en.onepiece-cardgame.com/images/cardlist/card/OP03-040.png","High-demand character art."
+op-005,Portgas.D.Ace,one-piece,Pillars of Strength,OP03-013,Secret Rare,NM,$132,available,Dallas,"https://en.onepiece-cardgame.com/images/cardlist/card/OP03-013.png","Orange foil glow; premium binder piece."
+op-006,Shanks,one-piece,Romance Dawn,OP01-120,Secret Rare,LP,$540,sold,Dallas,"https://en.onepiece-cardgame.com/images/cardlist/card/OP01-120.png","Sold in January private meetup."
+op-007,Yamato,one-piece,Kingdoms of Intrigue,OP04-112,Super Rare,NM,$66,available,Plano,"https://en.onepiece-cardgame.com/images/cardlist/card/OP04-112.png","Very clean edges and corners."
+op-008,Boa Hancock,one-piece,Memorial Collection,EB01-023,Special Rare,NM,$175,available,Frisco,"https://en.onepiece-cardgame.com/images/cardlist/card/EB01-023.png","Top-loader stored from pull day."
+
